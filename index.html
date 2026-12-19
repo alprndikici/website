@@ -7,9 +7,9 @@
   <meta name="theme-color" content="#0d1117">
   <title>Alperen Dikici | Portfolio</title>
   <link rel="icon" href="images/portfolio-logo.png" type="image/png">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=cyvatrix-compact">
   <script defer src="vendor/portfolio-icons.js"></script>
-  <script defer src="portfolio.js"></script>
+  <script defer src="portfolio.js?v=cyvatrix-compact"></script>
 </head>
 <body>
 <div id="ad-portfolio" class="ad-site">
@@ -24,16 +24,34 @@
     <section class="ad-section ad-about" id="ad-about"><h2>About me</h2><p>I grew up in Istanbul, Türkiye, and moved to the United States to pursue my education in Information Technology. My interests include cybersecurity, cloud computing, and building solutions that help people understand technology. Outside of IT, I enjoy photography and writing.</p></section>
     <section class="ad-section" id="ad-projects"><div class="ad-section-head"><h2>Selected projects</h2><a href="https://github.com/alprndikici" target="_blank" rel="noopener">GitHub profile <i data-lucide="external-link" aria-hidden="true"></i></a></div>
       <article class="ad-feature ad-cyvatrix" aria-labelledby="ad-cyvatrix-title">
+        <details class="ad-cyvatrix-disclosure" id="ad-cyvatrix-disclosure">
+          <summary class="ad-cyvatrix-summary">
+            <span class="ad-cyvatrix-summary-main">
+              <span class="ad-cyvatrix-brand">
+                <img src="images/cyvatrix/logo.svg" width="52" height="52" alt="">
+                <span>
+                  <span class="ad-cyvatrix-name" id="ad-cyvatrix-title">Cyvatrix</span>
+                  <span class="ad-cyvatrix-subtitle">Cybersecurity Awareness Platform</span>
+                </span>
+              </span>
+              <span class="ad-cyvatrix-summary-desc">A full-stack cybersecurity learning application built for NJIT IT 340.</span>
+            </span>
+            <span class="ad-cyvatrix-summary-features">
+              <span><i data-lucide="shield-check" aria-hidden="true"></i> Secure authentication &amp; MFA</span>
+              <span><i data-lucide="search" aria-hidden="true"></i> CVE vulnerability search</span>
+              <span><i data-lucide="key-round" aria-hidden="true"></i> Password strength checker</span>
+              <span><i data-lucide="list-checks" aria-hidden="true"></i> Personal security checklist</span>
+            </span>
+            <span class="ad-cyvatrix-expand">
+              <span class="ad-cyvatrix-open-label">View project</span>
+              <span class="ad-cyvatrix-close-label">Hide details</span>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </span>
+          </summary>
+          <div class="ad-cyvatrix-expanded">
         <div class="ad-cyvatrix-intro">
           <div>
             <p class="ad-label">Featured project · NJIT IT 340</p>
-            <div class="ad-cyvatrix-brand">
-              <img src="images/cyvatrix/logo.svg" width="52" height="52" alt="">
-              <div>
-                <h3 id="ad-cyvatrix-title">Cyvatrix</h3>
-                <p class="ad-cyvatrix-subtitle">Cybersecurity Awareness Platform</p>
-              </div>
-            </div>
             <p>A full-stack application designed to help users build safer digital habits, learn about vulnerabilities, and manage account security. Developed independently as a system administration project at NJIT.</p>
             <div class="ad-cyvatrix-actions">
               <a class="ad-primary" href="https://github.com/alprndikici/Cyvatrix" target="_blank" rel="noopener noreferrer"><i data-lucide="github" aria-hidden="true"></i> View on GitHub</a>
@@ -84,6 +102,11 @@
           <div class="ad-tags"><span>HTML / CSS / JS</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span><span>TOTP</span><span>Ubuntu</span><span>VMware Fusion</span><span>UFW</span><span>REST API</span></div>
           <p class="ad-cyvatrix-note">Educational lab project · Milestone 3 functional and security testing completed. Not a production deployment.</p>
         </div>
+            <div class="ad-cyvatrix-collapse-row">
+              <button class="ad-secondary" type="button" id="ad-cyvatrix-collapse">Hide project details <i data-lucide="chevron-up" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </details>
       </article>
       <div class="ad-project-grid"><article class="ad-project"><i data-lucide="lock-keyhole" aria-hidden="true"></i><h3>Encryption tool</h3><p>Explore message encryption and decryption using a Caesar cipher.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="password-cipher.html">Open project <i data-lucide="external-link" aria-hidden="true"></i></a></article><article class="ad-project"><i data-lucide="calculator" aria-hidden="true"></i><h3>Area calculator</h3><p>Calculate areas for a variety of geometric shapes.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="area-calculator.html">Open project <i data-lucide="external-link" aria-hidden="true"></i></a></article><article class="ad-project"><i data-lucide="code" aria-hidden="true"></i><h3>Text reverser</h3><p>Reverse complete sentences or individual words.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="text-reverser.html">Open project <i data-lucide="external-link" aria-hidden="true"></i></a></article><article class="ad-project" data-extra hidden><i data-lucide="clock" aria-hidden="true"></i><h3>Timer</h3><p>Display the current date and time in a readable format.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="timer.html">Open project</a></article><article class="ad-project" data-extra hidden><i data-lucide="calculator" aria-hidden="true"></i><h3>Calculator</h3><p>Perform basic arithmetic operations.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="calculator.html">Open project</a></article></div><button class="ad-more" id="ad-more" aria-expanded="false" type="button">Show all projects +</button>
     </section>
