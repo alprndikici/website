@@ -160,3 +160,28 @@ body {margin:0; font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sa
 #ad-portfolio .ad-network-canvas{width:100%;height:100%;display:block;position:absolute;inset:0}
 @media(max-width:900px){#ad-portfolio .ad-opening .ad-hero{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}#ad-portfolio .ad-hero h1{font-size:clamp(38px,5.9vw,66px)}}
 @media(max-width:720px){#ad-portfolio .ad-opening .ad-hero{display:flex}#ad-portfolio .ad-hero-visual{display:none}#ad-portfolio .ad-hero h1{font-size:clamp(38px,6.4vw,66px)}}
+
+/* Minimal opening screen navigation */
+#ad-portfolio .ad-opening .ad-location{margin-top:23px}
+#ad-portfolio .ad-opening .ad-about{padding-bottom:clamp(17px,2.7vh,28px)}
+#ad-portfolio .ad-scroll-cue{align-self:center;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:6px 18px 13px;margin:0 auto 9px;color:var(--muted);font-size:12px;line-height:1.35;text-decoration:none;border-radius:8px;transition:color .2s}
+#ad-portfolio .ad-scroll-cue:hover,#ad-portfolio .ad-scroll-cue:focus-visible{color:var(--accent)}
+#ad-portfolio .ad-scroll-chevron{display:block;width:11px;height:11px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:translateY(0) rotate(45deg);animation:ad-scroll-hint 2.5s ease-in-out infinite}
+@keyframes ad-scroll-hint{0%,100%{transform:translateY(0) rotate(45deg)}50%{transform:translateY(5px) rotate(45deg)}}
+@media(max-width:720px){#ad-portfolio .ad-opening .ad-about{padding-bottom:20px}#ad-portfolio .ad-scroll-cue{margin-bottom:7px}}
+@media(prefers-reduced-motion:reduce){#ad-portfolio .ad-scroll-chevron{animation:none}}
+
+
+#ad-portfolio .ad-scroll-cue{min-width:44px;min-height:48px;padding:8px 16px 13px;gap:0}
+#ad-portfolio .ad-social svg{width:16px;height:16px;flex-shrink:0}
+
+/* V6: balance the opening-screen spacing without moving the title or network. */
+@media (min-width:721px) and (min-height:760px){
+  #ad-portfolio .ad-opening .ad-about{position:relative;top:-24px}
+  #ad-portfolio .ad-opening .ad-location,
+  #ad-portfolio .ad-opening .ad-social{position:relative;top:18px}
+}
+@media (max-width:720px), (max-height:759px){
+  #ad-portfolio .ad-opening .ad-location{margin-top:34px}
+  #ad-portfolio .ad-opening .ad-about{padding-top:24px}
+}
