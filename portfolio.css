@@ -43,3 +43,51 @@ body {margin:0; font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sa
 #ad-portfolio .ad-photo:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:720px){#ad-portfolio :is(main,section,footer)[id]{scroll-margin-top:72px}}
 
+
+/* Cyvatrix featured project */
+#ad-portfolio .ad-cyvatrix{display:block;padding:28px;overflow:hidden}
+#ad-portfolio .ad-cyvatrix-intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start}
+#ad-portfolio .ad-cyvatrix-brand{display:flex;align-items:center;gap:13px;margin:12px 0 14px}
+#ad-portfolio .ad-cyvatrix-brand img{display:block;width:52px;height:52px;flex:0 0 52px;background:#101d29;padding:7px;border-radius:11px;object-fit:contain}
+#ad-portfolio .ad-cyvatrix-brand h3{font-size:32px}
+#ad-portfolio .ad-cyvatrix-brand .ad-cyvatrix-subtitle{font-size:15px;color:var(--accent);margin:4px 0 0;font-weight:500}
+#ad-portfolio .ad-cyvatrix-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#ad-portfolio .ad-cyvatrix-architecture{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:16px;min-width:0}
+#ad-portfolio .ad-cyvatrix h4{font-size:15px;font-weight:650;letter-spacing:-.015em;margin:0 0 12px;color:var(--fg)}
+#ad-portfolio .ad-cyvatrix-tier{display:flex;gap:10px;align-items:center;padding:10px 11px;background:var(--panel);border-radius:8px;border:1px solid var(--line)}
+#ad-portfolio .ad-cyvatrix-tier-number{color:var(--accent);font:12px ui-monospace,SFMono-Regular,monospace}
+#ad-portfolio .ad-cyvatrix-tier strong{display:block;color:var(--fg);font-size:13px}
+#ad-portfolio .ad-cyvatrix-tier small{display:block;color:var(--muted);font-size:12px;line-height:1.3;margin-top:2px}
+#ad-portfolio .ad-cyvatrix-connector{color:var(--accent);font-size:17px;display:flex;align-items:center;justify-content:center;gap:7px;margin:3px 0}
+#ad-portfolio .ad-cyvatrix-connector small{color:var(--muted);font-size:11px}
+#ad-portfolio .ad-cyvatrix-block{border-top:1px solid var(--line);padding-top:20px;margin-top:22px}
+#ad-portfolio .ad-cyvatrix-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#ad-portfolio .ad-cyvatrix-features>div{display:grid;grid-template-columns:20px minmax(0,1fr);column-gap:8px;align-items:start}
+#ad-portfolio .ad-cyvatrix-features>div svg{color:var(--accent);width:17px;height:17px;margin-top:3px}
+#ad-portfolio .ad-cyvatrix-features strong{font-size:14px;color:var(--fg);line-height:1.35}
+#ad-portfolio .ad-cyvatrix-features p{grid-column:2;font-size:13px;margin:4px 0 0;color:var(--muted)}
+#ad-portfolio .ad-cyvatrix-stack .ad-tags{margin:8px 0 12px}
+#ad-portfolio .ad-cyvatrix .ad-cyvatrix-note{font-size:12px;color:var(--muted);margin:0}
+#ad-portfolio .ad-cyvatrix-gallery{margin-top:22px;border-top:1px solid var(--line);padding-top:20px}
+#ad-portfolio .ad-cyvatrix-gallery figure{margin:0}
+#ad-portfolio .ad-cyvatrix-gallery .ad-shot{display:block;width:100%;border:1px solid var(--line);background:#0b1220;border-radius:12px;padding:0;overflow:hidden;cursor:zoom-in}
+#ad-portfolio .ad-cyvatrix-gallery .ad-shot img{display:block;width:100%;height:auto;max-height:390px;object-fit:contain;object-position:center}
+#ad-portfolio .ad-cyvatrix-gallery figcaption{color:var(--muted);font-size:13px;margin-top:9px}
+#ad-portfolio .ad-cyvatrix-gallery .ad-shot-tabs{display:flex;gap:8px;margin-top:12px;overflow:auto;padding:2px}
+#ad-portfolio .ad-shot-tab{font-size:13px!important;padding:8px 12px!important;white-space:nowrap;border-radius:8px;border:1px solid var(--line)!important}
+#ad-portfolio .ad-shot-tab[aria-selected="true"]{border-color:var(--accent)!important;color:var(--accent);background:var(--bg)}
+#ad-portfolio .ad-modal h3{font-size:17px;margin:18px 0 8px}
+#ad-portfolio.light .ad-cyvatrix-brand .ad-cyvatrix-subtitle{color:var(--accent)}
+@media(max-width:720px){#ad-portfolio .ad-cyvatrix{padding:20px}#ad-portfolio .ad-cyvatrix-intro{grid-template-columns:1fr;gap:20px}#ad-portfolio .ad-cyvatrix-features{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
+@media(max-width:490px){#ad-portfolio .ad-cyvatrix{padding:16px}#ad-portfolio .ad-cyvatrix-features{grid-template-columns:1fr}#ad-portfolio .ad-cyvatrix-actions>a,#ad-portfolio .ad-cyvatrix-actions>button{flex:1;white-space:nowrap}}
+#ad-portfolio .ad-cyvatrix-gallery-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+#ad-portfolio .ad-cyvatrix-gallery-head span{color:var(--muted);font-size:12px}
+#ad-portfolio .ad-cyvatrix-gallery .ad-shot-tabs{margin:0 0 12px;flex-wrap:wrap;overflow:visible}
+#ad-portfolio .ad-cyvatrix-gallery .ad-shot{height:clamp(220px,40vw,395px);display:grid;place-items:center}
+#ad-portfolio .ad-cyvatrix-gallery .ad-shot img{height:100%;width:100%;object-fit:contain}
+#ad-portfolio .ad-shot-tab[aria-pressed="true"]{border-color:var(--accent)!important;color:var(--accent);background:var(--bg)}
+#ad-portfolio .ad-shot-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#ad-portfolio .ad-modal.ad-shot-modal{width:min(1100px,94vw);max-width:94vw}
+#ad-portfolio .ad-modal.ad-shot-modal img{max-height:72vh;width:100%;object-fit:contain;margin:0 auto 10px;display:block}
+#ad-portfolio .ad-modal.ad-shot-modal p{margin-top:8px}
+@media(max-width:490px){#ad-portfolio .ad-cyvatrix-gallery .ad-shot-tabs{gap:6px}#ad-portfolio .ad-shot-tab{font-size:12px!important;padding:7px 9px!important}}

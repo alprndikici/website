@@ -23,7 +23,68 @@
     <section class="ad-hero"><div><p class="ad-kicker">Hello, I’m</p><h1>Alperen Dikici<span style="color:var(--accent)">.</span></h1><p class="ad-role">Cybersecurity &amp; Cloud Computing</p><p class="ad-desc">Information Technology student at New Jersey Institute of Technology. I build practical solutions, explore secure systems, and enjoy learning new technologies.</p><div class="ad-actions"><a class="ad-primary" href="#ad-projects">View projects <i data-lucide="arrow-down" aria-hidden="true"></i></a><button data-detail="resume" class="ad-secondary" type="button"><i data-lucide="file-text" aria-hidden="true"></i> Resume</button></div><div class="ad-location"><i data-lucide="map-pin" aria-hidden="true"></i> New Jersey, United States</div><div class="ad-social"><a href="https://github.com/alprndikici" target="_blank" rel="noopener"><i data-lucide="github" aria-hidden="true"></i> GitHub</a><a href="https://www.linkedin.com/in/alperen-dikici-39b8a71b8/" target="_blank" rel="noopener"><i data-lucide="linkedin" aria-hidden="true"></i> LinkedIn</a><a href="#ad-contact"><i data-lucide="mail" aria-hidden="true"></i> Email</a></div></div></section>
     <section class="ad-section ad-about" id="ad-about"><h2>About me</h2><p>I grew up in Istanbul, Türkiye, and moved to the United States to pursue my education in Information Technology. My interests include cybersecurity, cloud computing, and building solutions that help people understand technology. Outside of IT, I enjoy photography and writing.</p></section>
     <section class="ad-section" id="ad-projects"><div class="ad-section-head"><h2>Selected projects</h2><a href="https://github.com/alprndikici" target="_blank" rel="noopener">GitHub profile <i data-lucide="external-link" aria-hidden="true"></i></a></div>
-      <article class="ad-feature"><div><p class="ad-label">Featured project · NJIT IT 340</p><h3>Cyvatrix</h3><p>Cybersecurity awareness platform with secure authentication, MFA, vulnerability search, and interactive security checklists.</p><div class="ad-tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>Linux</span></div><button type="button" data-detail="cyvatrix" class="ad-text-link">Project details <i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div><div class="ad-terminal" aria-label="Cyvatrix feature overview"><div class="ad-terminal-head"><strong>cyvatrix / features</strong><i data-lucide="shield-check" aria-hidden="true"></i></div><div class="ad-term-line"><span>Authentication</span><span class="ad-pass">JWT</span></div><div class="ad-term-line"><span>Multi-factor auth</span><span class="ad-pass">TOTP</span></div><div class="ad-term-line"><span>Vulnerability data</span><span class="ad-pass">NVD</span></div><div class="ad-term-line"><span>Security checklist</span><span class="ad-pass">REST API</span></div><div class="ad-term-line"><span>Database</span><span class="ad-pass">MongoDB</span></div></div></article>
+      <article class="ad-feature ad-cyvatrix" aria-labelledby="ad-cyvatrix-title">
+        <div class="ad-cyvatrix-intro">
+          <div>
+            <p class="ad-label">Featured project · NJIT IT 340</p>
+            <div class="ad-cyvatrix-brand">
+              <img src="images/cyvatrix/logo.svg" width="52" height="52" alt="">
+              <div>
+                <h3 id="ad-cyvatrix-title">Cyvatrix</h3>
+                <p class="ad-cyvatrix-subtitle">Cybersecurity Awareness Platform</p>
+              </div>
+            </div>
+            <p>A full-stack application designed to help users build safer digital habits, learn about vulnerabilities, and manage account security. Developed independently as a system administration project at NJIT.</p>
+            <div class="ad-cyvatrix-actions">
+              <a class="ad-primary" href="https://github.com/alprndikici/Cyvatrix" target="_blank" rel="noopener noreferrer"><i data-lucide="github" aria-hidden="true"></i> View on GitHub</a>
+              <button class="ad-secondary" type="button" data-detail="cyvatrix">Project overview <i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+          <div class="ad-cyvatrix-architecture" aria-label="Three-tier laboratory architecture: front-end VM connects to back-end VM, which connects to database VM">
+            <h4>Three-tier architecture</h4>
+            <div class="ad-cyvatrix-tier"><div><strong>Front-end VM</strong><small>HTML · CSS · JavaScript · Node.js</small></div></div>
+            <div class="ad-cyvatrix-connector" aria-hidden="true">↓ <small>API proxy</small></div>
+            <div class="ad-cyvatrix-tier"><div><strong>Back-end VM</strong><small>Express.js · JWT · TOTP</small></div></div>
+            <div class="ad-cyvatrix-connector" aria-hidden="true">↓ <small>Restricted access</small></div>
+            <div class="ad-cyvatrix-tier"><div><strong>Database VM</strong><small>MongoDB · Access control</small></div></div>
+          </div>
+        </div>
+        <section class="ad-cyvatrix-gallery" aria-labelledby="ad-cyvatrix-gallery-title">
+          <div class="ad-cyvatrix-gallery-head">
+            <h4 id="ad-cyvatrix-gallery-title">Application screenshots</h4>
+            <span>Click image to enlarge</span>
+          </div>
+          <div class="ad-shot-tabs" role="group" aria-label="Cyvatrix screenshots">
+            <button class="ad-shot-tab" type="button" aria-pressed="true" data-shot-src="images/cyvatrix/home.webp" data-shot-title="Home" data-shot-caption="The Cyvatrix landing page introducing its three cybersecurity learning tools.">Home</button>
+            <button class="ad-shot-tab" type="button" aria-pressed="false" data-shot-src="images/cyvatrix/dashboard.webp" data-shot-title="Dashboard" data-shot-caption="Authenticated test account and the cybersecurity learning center. The account ID is hidden for privacy.">Dashboard</button>
+            <button class="ad-shot-tab" type="button" aria-pressed="false" data-shot-src="images/cyvatrix/vulnerability-search.webp" data-shot-title="Vulnerability Search" data-shot-caption="Search known vulnerabilities by CVE ID or keyword using the NIST National Vulnerability Database.">Vulnerability Search</button>
+            <button class="ad-shot-tab" type="button" aria-pressed="false" data-shot-src="images/cyvatrix/password-checker.webp" data-shot-title="Password Checker" data-shot-caption="Local password strength evaluation and security recommendations; sample passwords stay in the browser.">Password Checker</button>
+            <button class="ad-shot-tab" type="button" aria-pressed="false" data-shot-src="images/cyvatrix/security-checklist.webp" data-shot-title="Security Checklist" data-shot-caption="Personal security habits, completion progress, and saved checklist controls.">Security Checklist</button>
+          </div>
+          <figure>
+            <button type="button" class="ad-shot" id="ad-cyvatrix-shot" aria-label="Enlarge Cyvatrix Home screenshot">
+              <img id="ad-cyvatrix-photo" src="images/cyvatrix/home.webp" alt="Cyvatrix Home application screenshot" width="1228" height="660" loading="lazy" decoding="async">
+            </button>
+            <figcaption id="ad-cyvatrix-caption" aria-live="polite">The Cyvatrix landing page introducing its three cybersecurity learning tools.</figcaption>
+          </figure>
+        </section>
+        <div class="ad-cyvatrix-block">
+          <h4>Key features</h4>
+          <div class="ad-cyvatrix-features">
+            <div><i data-lucide="lock-keyhole" aria-hidden="true"></i><strong>Secure authentication</strong><p>JWT sessions and bcrypt password hashing.</p></div>
+            <div><i data-lucide="shield-check" aria-hidden="true"></i><strong>Multi-factor authentication</strong><p>TOTP verification and encrypted secret storage.</p></div>
+            <div><i data-lucide="code" aria-hidden="true"></i><strong>Vulnerability intelligence</strong><p>CVE and keyword searches via NIST NVD.</p></div>
+            <div><i data-lucide="lock-keyhole" aria-hidden="true"></i><strong>Password strength checker</strong><p>Client-side evaluation and recommendations.</p></div>
+            <div><i data-lucide="shield-check" aria-hidden="true"></i><strong>Personal security checklist</strong><p>User-specific progress stored in MongoDB.</p></div>
+            <div><i data-lucide="file-text" aria-hidden="true"></i><strong>Logging &amp; infrastructure</strong><p>Custom logs, Linux VMs and UFW firewall rules.</p></div>
+          </div>
+        </div>
+        <div class="ad-cyvatrix-block ad-cyvatrix-stack">
+          <h4>Technology stack</h4>
+          <div class="ad-tags"><span>HTML / CSS / JS</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span><span>TOTP</span><span>Ubuntu</span><span>VMware Fusion</span><span>UFW</span><span>REST API</span></div>
+          <p class="ad-cyvatrix-note">Educational lab project · Milestone 3 functional and security testing completed. Not a production deployment.</p>
+        </div>
+      </article>
       <div class="ad-project-grid"><article class="ad-project"><i data-lucide="lock-keyhole" aria-hidden="true"></i><h3>Encryption tool</h3><p>Explore message encryption and decryption using a Caesar cipher.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="password-cipher.html">Open project <i data-lucide="external-link" aria-hidden="true"></i></a></article><article class="ad-project"><i data-lucide="calculator" aria-hidden="true"></i><h3>Area calculator</h3><p>Calculate areas for a variety of geometric shapes.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="area-calculator.html">Open project <i data-lucide="external-link" aria-hidden="true"></i></a></article><article class="ad-project"><i data-lucide="code" aria-hidden="true"></i><h3>Text reverser</h3><p>Reverse complete sentences or individual words.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="text-reverser.html">Open project <i data-lucide="external-link" aria-hidden="true"></i></a></article><article class="ad-project" data-extra hidden><i data-lucide="clock" aria-hidden="true"></i><h3>Timer</h3><p>Display the current date and time in a readable format.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="timer.html">Open project</a></article><article class="ad-project" data-extra hidden><i data-lucide="calculator" aria-hidden="true"></i><h3>Calculator</h3><p>Perform basic arithmetic operations.</p><div class="ad-tags"><span>JavaScript</span></div><a class="ad-text-link" href="calculator.html">Open project</a></article></div><button class="ad-more" id="ad-more" aria-expanded="false" type="button">Show all projects +</button>
     </section>
     <section class="ad-section" id="ad-skills"><div class="ad-section-head"><h2>Technical skills</h2></div><div class="ad-skills"><div class="ad-skill"><h3>Security</h3><p>Authentication, MFA, UFW, vulnerability awareness</p></div><div class="ad-skill"><h3>Cloud &amp; systems</h3><p>AWS learning, Linux, VMware, networking</p></div><div class="ad-skill"><h3>Development</h3><p>HTML, CSS, JavaScript, Python, Node.js, Git</p></div></div></section>
