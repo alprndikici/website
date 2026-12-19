@@ -122,3 +122,41 @@ body {margin:0; font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sa
 #ad-portfolio .ad-cyvatrix-summary-features>span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 6px;margin-top:6px}
 #ad-portfolio .ad-cyvatrix-expand::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 2px 3px 2px;transition:transform .18s}
 #ad-portfolio .ad-cyvatrix-disclosure[open] .ad-cyvatrix-expand::after{transform:rotate(225deg);margin-top:4px}
+
+/* Proposed first-screen layout: hero + About, then Projects below the fold. */
+#ad-portfolio{--opening-header:71px}
+#ad-portfolio .ad-opening{
+  min-height:calc(100vh - var(--opening-header));
+  min-height:calc(100svh - var(--opening-header));
+  display:flex; flex-direction:column;
+}
+#ad-portfolio .ad-opening .ad-hero{
+  display:flex; flex:1 0 auto; align-items:center;
+  padding:clamp(40px,7vh,78px) 0;
+}
+#ad-portfolio .ad-opening .ad-desc{margin-top:20px}
+#ad-portfolio .ad-opening .ad-about{
+  padding-top:36px; padding-bottom:clamp(32px,7vh,72px);
+  align-items:start;
+}
+@media(max-width:720px){
+  #ad-portfolio{--opening-header:73px}
+  #ad-portfolio .ad-opening .ad-hero{padding:40px 0}
+  #ad-portfolio .ad-opening .ad-about{padding-top:30px;padding-bottom:38px}
+}
+@media(max-width:490px){
+  #ad-portfolio .ad-opening .ad-hero{padding:32px 0 40px}
+  #ad-portfolio .ad-opening .ad-about{gap:12px;padding-bottom:34px}
+  #ad-portfolio .ad-opening .ad-desc{margin-top:16px}
+}
+
+  
+/* Hero right-side visual prototypes. Other portfolio sections are unchanged. */
+#ad-portfolio .ad-opening .ad-hero{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);align-items:center}
+#ad-portfolio .ad-hero-visual{position:relative;isolation:isolate;min-width:0;aspect-ratio:1/1;max-height:430px;display:grid;place-items:center;pointer-events:auto;--visual-accent:117,179,255}
+#ad-portfolio.light .ad-hero-visual{--visual-accent:23,78,166}
+#ad-portfolio .ad-hero-visual::before{content:"";position:absolute;inset:4%;z-index:-2;background:radial-gradient(ellipse at center,rgba(var(--visual-accent),.11),transparent 69%);pointer-events:none}
+#ad-portfolio .ad-visual-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,rgba(var(--visual-accent),.08) 1px,transparent 1px),linear-gradient(to bottom,rgba(var(--visual-accent),.08) 1px,transparent 1px);background-size:36px 36px;mask-image:radial-gradient(ellipse at center,#000 2%,transparent 72%);z-index:-1}
+#ad-portfolio .ad-network-canvas{width:100%;height:100%;display:block;position:absolute;inset:0}
+@media(max-width:900px){#ad-portfolio .ad-opening .ad-hero{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}#ad-portfolio .ad-hero h1{font-size:clamp(38px,5.9vw,66px)}}
+@media(max-width:720px){#ad-portfolio .ad-opening .ad-hero{display:flex}#ad-portfolio .ad-hero-visual{display:none}#ad-portfolio .ad-hero h1{font-size:clamp(38px,6.4vw,66px)}}
